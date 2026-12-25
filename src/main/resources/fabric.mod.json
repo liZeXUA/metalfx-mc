@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "metalfx-mc",
+  "version": "0.1.0+mc26.4.1",
+  "name": "MetalFX for Minecraft",
+  "description": "Apple MetalFX Spatial/Temporal Upscaling and Metal 4 Frame Interpolation for Minecraft 26.4.1 Vulkan (MoltenVK) + Iris Shaders on macOS.",
+  "authors": ["MetalFX-MC"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.metalfx.mc.MetalFXMod"
+    ]
+  },
+  "mixins": [
+    "metalfx-mc.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.19.0",
+    "minecraft": ">=26.4"
+  }
+}

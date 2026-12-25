@@ -1,0 +1,18 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.metalfx.mc.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "FrontendGpuDeviceAccessor",
+    "MixinVulkanFeatureSets",
+    "MixinVulkanBackend",
+    "MixinVulkanDevice",
+    "MixinGameRenderer",
+    "MixinKeyboardHandler",
+    "MixinHud"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

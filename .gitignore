@@ -1,0 +1,10 @@
+build/
+*.jar
+*.dylib
+*.class
+.DS_Store
+.idea/
+*.iml
+.vscode/
+.gradle/
+run/
